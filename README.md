@@ -1,6 +1,7 @@
 # devfestlineup
 
 O festival dos desenvolvedores
+Feito em sala de aula
 
 ## Getting Started
 
